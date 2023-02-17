@@ -27,7 +27,7 @@ By presenting to the player a simple instruction without much guidance to build 
     <li>I didn't finish but it is easy to complete, just time-consuming</li>  
     <li>I didn't think about it. I was concentrating on how to get the coins</li> 
     <li>I didn't think of stacking the blocks</li> 
-    <li>I think that would help a lot! Being able to undo blocks allow me to save time to figure out a solution to the extra blocks I created by mistake or because of the control's sensitivity. It would help if I was aiming for a nicely-built aesthetic structure. But I like the challenge of not being able to undo my mistakes</li>
+    <li>I think that would help a lot! Being able to undo blocks allows me to save time to figure out a solution to the extra blocks I created by mistake or because of the control's sensitivity. It would help if I was aiming for a nicely-built aesthetic structure. But I like the challenge of not being able to undo my mistakes</li>
     <li>I really like the clicking aspect of the game. I think it takes a lot of time to get to the coins but if that's the intention, I think you have to make it more incentive in a way that would guide the player to go get it. The glowing particles were intense!</li>
     </ol>
  
@@ -48,7 +48,7 @@ By presenting to the player a simple instruction without much guidance to build 
     <li>Didn't even know it was possible</li>
     <li>It was easier and probably faster to stack and build than going around strategizing to build my structures</li>
     <li>It would have been super if that was available because then I could undo my mistake of adding one or too many blocks</li> 
-    <li>I like it. The overflowing particles made the game more challenging. It was also a challenge to try to get to the highest coins in the game. I wouldn't say that it wasn't enjoyable but I think it would be nice if there was a timer to incite the player to go faster. Basically add another kind of challenge through pressure haha</li></ol>
+    <li>I like it. The overflowing particles made the game more challenging. It was also a challenge to try to get to the highest coins in the game. I wouldn't say that it wasn't enjoyable but I think it would be nice if there was a timer to incite the player to go faster. Basically, add another kind of challenge through pressure haha</li></ol>
 
   <b>Comments:</b> 
   <ul><em><li>This was fun to click around finding ways to get to the coins</li>
@@ -73,24 +73,43 @@ By presenting to the player a simple instruction without much guidance to build 
     <li>Easy yes but it takes time to familiarize with the controls and environment</li> 
     <li>---I did not ask this question because she was too concentrated on how to build her way up to get the coins by familiarizing herself with the controls---</li>
     <li>---I didn't ask this either but she stacked the blocks when she couldn't build the structure and I guess that was more effective as she just needed to click a couple of times, but she also tried to build some sort of disconnected bridge by going around the coins strategizing her way to the coins---</li> 
-    <li>I didn't paid attention to that but I think I seldomly tried to break block by clicking on it again but that obviously didn't work.</li> 
-    <li>I think this prototype has the potential to be used for the final prototypes. I like it. It's challenging in a way that you have to figure out what to do but give you enough freedom to complete your goals. The glowing particles are very distracting. I think it would be better if they disappear after some time (even if it's gradually to keep this sense of difficulty). I also think that the instruction should reveal another hint or be clarified so that the player would know what to do with the block (to prevent players to be like me to have to figure out what to do)</li></ol>
+    <li>I didn't pay attention to that but I think I seldom tried to break the block by clicking on it again but that obviously didn't work.</li> 
+    <li>I think this prototype has the potential to be used for the final prototypes. I like it. It's challenging in a way that you have to figure out what to do but it gives you enough freedom to complete your goals. The glowing particles are very distracting. I think it would be better if they disappear after some time (even if it's gradually to keep this sense of difficulty). I also think that the instruction should reveal another hint or be clarified so that the player would know what to do with the block (to prevent players to be like me to have to figure out what to do)</li></ol>
+
+  <b>Comments</b>
+  <ul><em><li>I think this prototype can be really enjoyable in terms of having complete control on creative freedom and having successfully reached a challenge through simple strategies that can be time-consuming</li>
+    <li>I can't wait to see how this prototype can be improved if you choose to work on it</li></em></ul>
+
+  ### <b>Common Issues<b>
+
+  <ul><li>Particles emitting yellow glow were too intense → blocking vision</li> 
+    <li>The controls were too sensitive</li> 
+    <li>It takes a while to get to the coins</li>
+    <li>Not enough guidance...despite wanting to keep it open-ended</li> 
+    <li>A lot of clicking though it's not bad, it's a bit annoying over time</li> 
+    <li>No option to undo/break the blocks</li>
+    </ul>
+
+  ### <b>Suggestions or Improvements to make<b>
   
-  <b>Suggestions or Improvements to make<b>
-  
-  <ul><li>Add a challenging incentive (timer, level of difficulty, reward, etc,)</li>
+  <ul><li>Add a challenging incentive (timer, level of difficulty, danger to avoid like cross this bridge without falling down to get the coin, etc,)</li>
     <li>Add more guidance so the player won't give up on collecting the coins<ol>
       <li>Have multiple structures or blocks pre-built (mountain, bump, stairs, blocks requiring player to jump)</li>
     <li>Give a more throughout instruction</li> 
     <li>Add interactions</li> 
-    <li>Make the particles disappear after a specific time, while particles emitted from other coins remains → sense of unpreditability</li></ol></li> 
+    <li>Make the particles disappear after a specific time, while particles emitted from other coins remain → sense of unpreditability</li></ol></li> 
     <li>Adjust the controls (of jumping and moving) of the first controller</li> 
-    <li></li></ul>
+    <li>Require some fine-tuning visually</li></ul>
+
+  ## <b>What did I learn?</b>
   
-  <b>Common Issues<b>
-  
-  <br>
-  
-  <b>What did I learn?</b>
-  
+  I was surprised that the players would start building something from the displayed block but I guess that was also confusing when I put myself in their place. The simple instruction was too abstract and needed more clarification so players won't have to take a lot of time to figure out what to do. For example, it can be improved by telling them how to generate the blocks: "Make something by generating blocks with your mouse pointer." 
+
+  I will build some structures not only to enhance the prototype visually and aesthetically but also to guide players in showing them what kind of structure they can make (bridges, miniature versions of mountains, stairways, floating disconnected platforms (similar to Mario Bros games).
+
+  I might add a timer and different levels of difficulty once I know how to code a transition scene (Game Over or Next Level scenes) like a storyline or so. 
+
+  I will also adjust the controls of the first controller so that players can jump and move around without any friction or getting stuck not being able to jump or go backward.
+
+
   
