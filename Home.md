@@ -2,7 +2,7 @@
 
 ## <b>Design Hypothesis</b>  
 
-By presenting to the player a simple instruction without much guidance to build a path, I believe that they can collect all the floating coins. So if I provide them the option to generate an unlimited amount of blocks, then the player will be able to create a path to collect the coins. With the creative freedom the player will be given to build their path, will the user try to pick up all the coins or will they give up on the coins that are higher up?  
+By presenting to the player a simple instruction without much guidance to build a path, I believe that they can collect all the floating coins. So if I provide them the option to generate an unlimited amount of blocks, then the player will be able to create a path to collect the coins. With the creative freedom the player will be given to build their way, will the user try to pick up all the coins or will they give up on the coins that are higher up?  
 
 ## <b>List of questions for playtesters</b>
 <ol><li>Was the only instruction too vague? Were you confused and did not know what to do?</li>
@@ -48,7 +48,7 @@ By presenting to the player a simple instruction without much guidance to build 
     <li>Didn't even know it was possible</li>
     <li>It was easier and probably faster to stack and build than going around strategizing to build my structures</li>
     <li>It would have been super if that was available because then I could undo my mistake of adding one or too many blocks</li> 
-    <li>I like it. The overflowing particles made the game more challenging. It was also a challenge to try to get to the highest coins in the game. I wouldn't say that it wasn't enjoyable but I think it would be nice if there was a timer to incite the player to go faster. Basically, add another kind of challenge through pressure haha</li></ol>
+    <li>I like it. The overflowing particles made the game more challenging. Trying to get to the highest coins in the game was also a challenge. I wouldn't say that it wasn't enjoyable but I think it would be nice if there was a timer to incite the player to go faster. Basically, add another kind of challenge through pressure haha</li></ol>
 
   <b>Comments:</b> 
   <ul><em><li>This was fun to click around finding ways to get to the coins</li>
@@ -92,7 +92,7 @@ By presenting to the player a simple instruction without much guidance to build 
 
   ### <b>Suggestions or Improvements to make<b>
   
-  <ul><li>Add a challenging incentive (timer, level of difficulty, danger to avoid like cross this bridge without falling down to get the coin, etc,)</li>
+  <ul><li>Add a challenging incentive (timer, level of difficulty, danger to avoid like crossing this bridge without falling down to get the coin, etc,)</li>
     <li>Add more guidance so the player won't give up on collecting the coins<ol>
       <li>Have multiple structures or blocks pre-built (mountain, bump, stairs, blocks requiring player to jump)</li>
     <li>Give a more throughout instruction</li> 
@@ -105,11 +105,8 @@ By presenting to the player a simple instruction without much guidance to build 
   
   I was surprised that the players would start building something from the displayed block but I guess that was also confusing when I put myself in their place. The simple instruction was too abstract and needed more clarification so players won't have to take a lot of time to figure out what to do. For example, it can be improved by telling them how to generate the blocks: "Make something by generating blocks with your mouse pointer." 
 
-  I will build some structures not only to enhance the prototype visually and aesthetically but also to guide players in showing them what kind of structure they can make (bridges, miniature versions of mountains, stairways, floating disconnected platforms (similar to Mario Bros games).
+  I will build some structures not only to enhance the prototype visually and aesthetically but also to guide players in showing them what kind of structure they can make (bridges, miniature versions of mountains, stairways, floating disconnected platforms (similar to Mario Bros games). I might add a timer and different levels of difficulty once I know how to code a transition scene (Game Over or Next Level scenes) like a storyline or so. I will also adjust the controls of the first controller so that players can jump and move around without any friction or getting stuck not being able to jump or go backward.
 
-  I might add a timer and different levels of difficulty once I know how to code a transition scene (Game Over or Next Level scenes) like a storyline or so. 
-
-  I will also adjust the controls of the first controller so that players can jump and move around without any friction or getting stuck not being able to jump or go backward.
-
+  Overall, I learned that the prototype is self-explanatory and straightforward once the players get a hold of how to generate the blocks to build something. That said, I learned that I need to be a bit clearer in writing my instructions despite wanting to keep it open-ended so players won't have to take so much time to figure out the controls. I learned that I, as a game designer, should support the players and not let them do everything by themselves. Else it is not enjoyable nor entertaining or rewarding.
 
   
