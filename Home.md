@@ -42,28 +42,50 @@ By presenting to the player a simple instruction without much guidance to build 
     <li>Agile with the controls</li></ul>
 
   <b>Q&A</b>
-  <ul><li>Clear but not sure if I had to use the block displayed as an example of not</li>  
+  <ol><li>Clear but not sure if I had to use the block displayed as an example of not</li>  
     <li>Yeahh, collecting all the coins</li> 
     <li>Hmmm, easy but time-consuming since the game only offers the option to build something when the block touches the ground or the generated block</li> 
     <li>Didn't even know it was possible</li>
     <li>It was easier and probably faster to stack and build than going around strategizing to build my structures</li>
     <li>It would have been super if that was available because then I could undo my mistake of adding one or too many blocks</li> 
-    <li>I like it. The overflowing particles made the game more challenging. It was also a challenge to try to get to the highest coins in the game. <em>Did you succeed? How?</em> I wouldn't say that it wasn't enjoyable but I think it would be nice if there was a timer to incite the player to go faster. Basically add another kind of challenge through pressure haha</li></ol>
+    <li>I like it. The overflowing particles made the game more challenging. It was also a challenge to try to get to the highest coins in the game. I wouldn't say that it wasn't enjoyable but I think it would be nice if there was a timer to incite the player to go faster. Basically add another kind of challenge through pressure haha</li></ol>
 
   <b>Comments:</b> 
-  <ul><em>This was fun to click around finding ways to get to the coins</em></ul>
+  <ul><em><li>This was fun to click around finding ways to get to the coins</li>
+    <li>Overall, I think it's a really nice game. There are just minor modifications you need to add to make the game more playable and exciting for the player.
+    <ol><li>Add a timer</li> 
+    <li>Adjust the controls so the character can jump smoothly (make the movements of the first controller easier to manipulate</li> 
+    <li>Add more levels of difficulty, which is a good potential for this type of prototype</li></ol></li> 
+    <li><b>Did you succeed? How?</b>---Yes, by building a spiral staircase because I didn't stack my blocks---</li> 
+    <li>I think it would be better if the player can create a block in mid-air. For example, when I jump to go to another structure that I built I could create a block as I'm jumping so it wouldn't take so much time OR I can create a block every time I jump that way there is less clicking to do.</li></em></ul>
     
   ### <b>Paola</b>
   
-  <ul><li></li> 
-    <li></li> 
-    <li></li></ul>
+  <ul><li>Looked around briefly: noticed the coins and instructions</li> 
+    <li>Tried to pick up the displayed block → didn't understand how to generate blocks</li> 
+    <li>Tested the block-building first → getting familiarized with the controls</li>
+    <li>Went to the coins floating mid-level and tried to build her way up</li>
+    <li>Struggled to control and jump</li></ul>
     
-  <br>
+  <b>Q&A</b>
+  <ol><li>It was vague in a way, where I need to ask myself "am I supposed to pick up the block pointed at after reading the instruction?" But after figuring that out the game explains itself.</li>
+    <li>Yeah, to collect the coins</li> 
+    <li>Easy yes but it takes time to familiarize with the controls and environment</li> 
+    <li>---I did not ask this question because she was too concentrated on how to build her way up to get the coins by familiarizing herself with the controls---</li>
+    <li>---I didn't ask this either but she stacked the blocks when she couldn't build the structure and I guess that was more effective as she just needed to click a couple of times, but she also tried to build some sort of disconnected bridge by going around the coins strategizing her way to the coins---</li> 
+    <li>I didn't paid attention to that but I think I seldomly tried to break block by clicking on it again but that obviously didn't work.</li> 
+    <li>I think this prototype has the potential to be used for the final prototypes. I like it. It's challenging in a way that you have to figure out what to do but give you enough freedom to complete your goals. The glowing particles are very distracting. I think it would be better if they disappear after some time (even if it's gradually to keep this sense of difficulty). I also think that the instruction should reveal another hint or be clarified so that the player would know what to do with the block (to prevent players to be like me to have to figure out what to do)</li></ol>
   
-  <b>Common Interests<b>
+  <b>Suggestions or Improvements to make<b>
   
-  <br>
+  <ul><li>Add a challenging incentive (timer, level of difficulty, reward, etc,)</li>
+    <li>Add more guidance so the player won't give up on collecting the coins<ol>
+      <li>Have multiple structures or blocks pre-built (mountain, bump, stairs, blocks requiring player to jump)</li>
+    <li>Give a more throughout instruction</li> 
+    <li>Add interactions</li> 
+    <li>Make the particles disappear after a specific time, while particles emitted from other coins remains → sense of unpreditability</li></ol></li> 
+    <li>Adjust the controls (of jumping and moving) of the first controller</li> 
+    <li></li></ul>
   
   <b>Common Issues<b>
   
