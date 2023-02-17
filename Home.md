@@ -31,7 +31,8 @@ By presenting to the player a simple instruction without much guidance to build 
     <li>I really like the clicking aspect of the game. I think it takes a lot of time to get to the coins but if that's the intention, I think you have to make it more incentive in a way that would guide the player to go get it. The glowing particles were intense!</li>
     </ol>
  
-  <b>Comments:</b> <em>This was fun to click around finding ways to get to the coins</em> 
+  <b>Comments:</b> 
+  <ul><em>This was fun to click around finding ways to get to the coins</em></ul>
   
   ### <b>Alex</b>
   
@@ -42,10 +43,15 @@ By presenting to the player a simple instruction without much guidance to build 
 
   <b>Q&A</b>
   <ul><li>Clear but not sure if I had to use the block displayed as an example of not</li>  
-    <li></li> 
-    <li></li> 
-    <li></li>
-    <li></li></ol>
+    <li>Yeahh, collecting all the coins</li> 
+    <li>Hmmm, easy but time-consuming since the game only offers the option to build something when the block touches the ground or the generated block</li> 
+    <li>Didn't even know it was possible</li>
+    <li>It was easier and probably faster to stack and build than going around strategizing to build my structures</li>
+    <li>It would have been super if that was available because then I could undo my mistake of adding one or too many blocks</li> 
+    <li>I like it. The overflowing particles made the game more challenging. It was also a challenge to try to get to the highest coins in the game. <em>Did you succeed? How?</em> I wouldn't say that it wasn't enjoyable but I think it would be nice if there was a timer to incite the player to go faster. Basically add another kind of challenge through pressure haha</li></ol>
+
+  <b>Comments:</b> 
+  <ul><em>This was fun to click around finding ways to get to the coins</em></ul>
     
   ### <b>Paola</b>
   
