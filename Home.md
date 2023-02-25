@@ -15,7 +15,7 @@ By presenting to the player a simple instruction without much guidance to build 
   
   ## <b>Playtesting Notes</b>  
   
-  ### <b>Felicia</b>
+  ### <b>Player 1: Felicia</b>
   
   <ul><li>Went straight to collect coins without observing her surroundings</li> 
     <li>Tried to build a structure to make a bridge/path to reach the coins</li></ul>
@@ -34,7 +34,7 @@ By presenting to the player a simple instruction without much guidance to build 
   <b>Comments:</b> 
   <ul><em>This was fun to click around finding ways to get to the coins</em></ul>
   
-  ### <b>Alex</b>
+  ### <b>Player 2: Alex</b>
   
   <ul><li>Took his time to observed the surroundings</li> 
     <li>Ignored the coins on the ground and went straight for the "highest" coin</li> 
@@ -59,7 +59,7 @@ By presenting to the player a simple instruction without much guidance to build 
     <li><b>Did you succeed? How?</b>---Yes, by building a spiral staircase because I didn't stack my blocks---</li> 
     <li>I think it would be better if the player can create a block in mid-air. For example, when I jump to go to another structure that I built I could create a block as I'm jumping so it wouldn't take so much time OR I can create a block every time I jump that way there is less clicking to do.</li></em></ul>
     
-  ### <b>Paola</b>
+  ### <b>Player 3: Paola</b>
   
   <ul><li>Looked around briefly: noticed the coins and instructions</li> 
     <li>Tried to pick up the displayed block → didn't understand how to generate blocks</li> 
